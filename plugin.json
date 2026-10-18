@@ -1,7 +1,7 @@
 {
   "slug": "SFSSuper",
   "name": "SFS Super",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "license": "GPL-3.0-or-later",
   "brand": "SFS Super",
   "author": "Stuart Frederich-Smith",
@@ -17,6 +17,7 @@
       "slug": "2OPFM",
       "name": "2OPFM",
       "description": "Two-operator FM voice: the stock firmware emulated, plus five alternative firmwares",
+      "modularGridUrl": "https://modulargrid.net/e/super-synthesis-2opfm-",
       "tags": [
         "Synth voice",
         "Oscillator",
@@ -28,6 +29,7 @@
       "slug": "PHRSR",
       "name": "PHRSR",
       "description": "Two 16-step phrases recorded live from one knob, with clock in and out",
+      "modularGridUrl": "https://modulargrid.net/e/super-synthesis-phrsr",
       "tags": [
         "Sequencer",
         "Recording",
@@ -39,6 +41,7 @@
       "slug": "SVFs",
       "name": "SVFs",
       "description": "Two 2164 state-variable filters, 1V/oct and self-oscillating",
+      "modularGridUrl": "https://modulargrid.net/e/super-synthesis-svfs",
       "tags": [
         "Filter",
         "Hardware clone"
@@ -48,6 +51,7 @@
       "slug": "EG",
       "name": "EG",
       "description": "Fast analog attack/decay envelope with one-shot or re-trigger and end-of-cycle out",
+      "modularGridUrl": "https://modulargrid.net/e/super-synthesis-eg",
       "tags": [
         "Envelope generator",
         "Hardware clone"
@@ -57,6 +61,7 @@
       "slug": "VCAs",
       "name": "VCAs",
       "description": "Four linear 2164 VCAs that chain into a mixer",
+      "modularGridUrl": "https://modulargrid.net/e/super-synthesis-vcas",
       "tags": [
         "VCA",
         "Mixer",
@@ -67,6 +72,7 @@
       "slug": "SCANNER",
       "name": "SCANNER",
       "description": "One scan voltage crossfading four overlapping CV windows",
+      "modularGridUrl": "https://modulargrid.net/e/super-synthesis-scanner",
       "tags": [
         "Utility",
         "Mixer",
@@ -77,6 +83,7 @@
       "slug": "TVCA",
       "name": "TVCA",
       "description": "Two-input OTA VCA with tanh distortion",
+      "modularGridUrl": "https://modulargrid.net/e/super-synthesis-tvca",
       "tags": [
         "VCA",
         "Distortion",
@@ -88,6 +95,7 @@
       "slug": "CHORUS",
       "name": "CHORUS",
       "description": "Modulated delay line with inverted feedback, from chorus to 300 ms echo",
+      "modularGridUrl": "https://modulargrid.net/e/super-synthesis-chorus",
       "tags": [
         "Chorus",
         "Delay",
@@ -99,6 +107,7 @@
       "slug": "ROOM",
       "name": "ROOM",
       "description": "Allpass reverb in one shared buffer, with filtered feedback and a dry/wet slider",
+      "modularGridUrl": "https://modulargrid.net/e/super-synthesis-room",
       "tags": [
         "Reverb",
         "Effect",

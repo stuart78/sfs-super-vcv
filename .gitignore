@@ -5,3 +5,4 @@ plugin.so
 plugin.dll
 .DS_Store
 .plugin.json.src
+__pycache__/
