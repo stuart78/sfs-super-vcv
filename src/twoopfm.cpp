@@ -429,6 +429,12 @@ struct TwoOp : Module {
 	AmpEnv env;
 	int ctl = 0;
 	static const int CTL_DIV = 16;
+	// The stock firmware powers up with its envelope open (ENV_INIT 1.0 in
+	// 2op_main.h), so the hardware drones until its first trigger. That is
+	// kept for a module with nothing in TRIG. With a cable in TRIG when the
+	// voice starts (a patch loading, a mode change) the envelope starts closed
+	// instead, so a loaded patch is silent until its first trigger.
+	bool fresh = true;
 
 	// resolved at control rate
 	float f0 = 261.63f, atkInc = 0.f, decCoef = 0.f;
@@ -479,6 +485,7 @@ struct TwoOp : Module {
 		for (auto& row : grain) for (Grain& g : row) g.on = false;
 		phF = 0.f;
 		ctl = 0;
+		fresh = true;
 	}
 
 	void onReset() override { pendingMode = MODE_STOCK; voct = true; }
@@ -672,6 +679,11 @@ struct TwoOp : Module {
 
 		float y = 0.f;
 		if (mode == MODE_STOCK) {
+			if (fresh) {
+				fresh = false;
+				if (inputs[TRIG_INPUT].isConnected())
+					stock.env.output = stock.env.target = 0.f;
+			}
 			stock.voctJumper = voct;
 			stock.readAdcs(params[KHZ_PARAM].getValue(), params[RATIO_PARAM].getValue(),
 			               params[FM_PARAM].getValue(), params[DECAY_PARAM].getValue(),
